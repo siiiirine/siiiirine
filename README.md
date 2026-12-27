@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Sirine Atoum, AI engineering student and data science explorer. A duck in a green gingham scarf and pink sunglasses holds a bunch of tulips.">
+  <img src="assets/hero.svg" width="100%" alt="Sirine Atoum">
 </p>
 
 I'm a fourth-year Artificial Intelligence and Data Science student at **ENSIA**, Algeria's National Higher School of Artificial Intelligence. My ambition is to build beyond what already exists, and turn technological possibilities into meaningful impact.
