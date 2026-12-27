@@ -4,7 +4,6 @@
 
 I'm a fourth-year Artificial Intelligence and Data Science student at **ENSIA**, Algeria's National Higher School of Artificial Intelligence. My ambition is to build beyond what already exists, and turn technological possibilities into meaningful impact.
 
-- 🌷 **Studying:** machine learning, deep learning, NLP and time series
 - 🛡️ **Recently:** AI intern at ENAGEO, protecting sensitive information in LLM prompts
 - 🌍 **I speak:** Arabic, French and English
 
